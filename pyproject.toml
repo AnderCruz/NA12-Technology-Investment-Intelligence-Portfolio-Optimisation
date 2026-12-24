@@ -1,0 +1,5 @@
+# Proposed local test discovery for the src layout.
+# Runtime, tooling versions and dependency adoption remain separately governed.
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
